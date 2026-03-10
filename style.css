@@ -1,0 +1,125 @@
+/* Configuración General */
+body {
+    background-color: #f4f7e6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    background-color: #fff;
+    padding: 2px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    text-align: center;
+    font-size: 22px;
+    margin: 15px 0;
+    color: #000;
+}
+
+/* Estilos de Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #777;
+    padding: 6px;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+/* Encabezados de Sección */
+.header-blue {
+    background-color: #5bc0de;
+    text-align: center;
+    font-weight: bold;
+}
+
+.header-blue-dark {
+    background-color: #4a90a4;
+    color: white;
+    text-align: center;
+}
+
+.header-orange {
+    background-color: #f0ad4e;
+    text-align: center;
+    font-weight: bold;
+}
+
+.label-blue { background-color: #bce8f1; font-weight: 500; }
+.label-orange { background-color: #f9e2c2; font-weight: 500; }
+.bg-light-yellow { background-color: #fdfd96; }
+
+/* Inputs y Textareas */
+input[type="text"], textarea {
+    width: 100%;
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    resize: none;
+}
+
+.input-cell { padding: 2px 5px; }
+
+.checkbox-group {
+    text-align: center;
+    padding: 10px;
+}
+
+.checkbox-group span {
+    margin-right: 15px;
+    white-space: nowrap;
+}
+
+/* Aula del Futuro (Colores específicos) */
+.adf-zones td {
+    font-weight: bold;
+    text-align: center;
+    color: #000;
+    height: 30px;
+}
+
+.z-interactua { background-color: #b128b1; }
+.z-investiga  { background-color: #d9d9d9; }
+.z-desarrolla { background-color: #ff0000; }
+.z-crea       { background-color: #92d050; }
+.z-explora    { background-color: #ffff00; }
+.z-presenta   { background-color: #ffc000; }
+
+.adf-content td {
+    height: 80px;
+}
+
+.adf-content textarea {
+    height: 100%;
+}
+
+/* Subencabezados Actividades */
+.table-subheaders td {
+    background-color: #5bc0de;
+    font-weight: bold;
+    text-align: center;
+    font-size: 11px;
+}
+
+.activity-row td {
+    height: 35px;
+}
+
+.note {
+    font-weight: normal;
+    font-size: 11px;
+}
+
+.bold { font-weight: bold; text-align: center; }
